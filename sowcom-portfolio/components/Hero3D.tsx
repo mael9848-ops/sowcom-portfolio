@@ -36,12 +36,17 @@ export default function Hero3D() {
     );
 
     // Animate CTA buttons
-    tl.fromTo(
-      ctaRef.current?.querySelectorAll('a'),
-      { opacity: 0, y: 20 },
-      { opacity: 1, y: 0, duration: 0.6, stagger: 0.1, ease: 'power2.out' },
-      0.6
-    );
+    if (ctaRef.current) {
+      const buttons = ctaRef.current.querySelectorAll('a');
+      if (buttons.length > 0) {
+        tl.fromTo(
+          buttons,
+          { opacity: 0, y: 20 },
+          { opacity: 1, y: 0, duration: 0.6, stagger: 0.1, ease: 'power2.out' },
+          0.6
+        );
+      }
+    }
 
     // Animate canvas
     tl.fromTo(
