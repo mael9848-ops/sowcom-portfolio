@@ -1,7 +1,7 @@
 'use client';
 
 import Header from '@/components/Header';
-import HeroAnimated from '@/components/HeroAnimated';
+import Hero3D from '@/components/Hero3D';
 import About from '@/components/About';
 import ServicesAnimated from '@/components/ServicesAnimated';
 import PortfolioAnimated from '@/components/PortfolioAnimated';
@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-dark">
       <Header />
-      <HeroAnimated />
+      <Hero3D />
       <About />
       <ServicesAnimated />
       <PortfolioAnimated />
