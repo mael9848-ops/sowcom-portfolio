@@ -2,7 +2,6 @@
 const nextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
-    minimumCacheValidationSeconds: 60,
   },
 };
 
