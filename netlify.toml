@@ -1,0 +1,7 @@
+[build]
+  base = "sowcom-portfolio"
+  command = "npm run build -- --webpack"
+  publish = ".next"
+
+[context.deploy-preview]
+  command = "npm ci && npm run build -- --webpack"
